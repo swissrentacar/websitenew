@@ -1,6 +1,6 @@
 (() => {
   // Enable or disable the offer on all pages.
-  const popupEnabled = true;
+  const popupEnabled = false;
   if (!popupEnabled) return;
 
   const popup = document.querySelector('.anniversary-popup');
