@@ -84,9 +84,10 @@
   <meta name="msapplication-TileColor" content="#ffffff">
   <meta name="msapplication-TileImage" content="favicon-4/mstile-150x150.png">  <link rel="stylesheet" href="anniversary-popup.css">
   <script src="anniversary-popup.js" defer></script>
+  <link rel="stylesheet" href="christmas.css">
 </head>
 
-<body>
+<body class="christmas-page">
 <!-- ===== TOP BAR ===== -->
 <div class="topbar" id="topbar">
   <div class="topbar-container">
@@ -281,7 +282,10 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
   </script>
 
 <!-- 🚗 HERO SECTION -->
-<section class="hero-section" id="home" data-aos="fade-in">
+<section class="hero-section christmas-hero" id="home" data-aos="fade-in">
+  <div class="christmas-lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="christmas-snow" aria-hidden="true"></div>
+  <div class="christmas-ornaments" aria-hidden="true"></div>
   <picture class="hero-bg">
     <!-- Mobile -->
     <source srcset="img/indeximg/background.webp" media="(max-width: 768px)">
@@ -294,6 +298,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
   <div class="hero-overlay">
     <div class="hero-content" data-aos="fade-up" data-aos-delay="300">
+      <span class="christmas-eyebrow">THE CHRISTMAS JOURNEY</span>
       <h1>Swiss Rent a Car <br>Cars, Vans, Minivans & Minibuses for Rent in Zurich</h1>
       <p>
         At <strong>Swiss Rent a Car</strong> in <strong>Kloten near Zurich</strong>, you’ll find modern
@@ -305,6 +310,15 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
     </div>
   </div>
 </section>
+
+<aside class="christmas-greeting" aria-label="Merry Christmas">
+  <span class="christmas-greeting__star" aria-hidden="true">✦</span>
+  <div>
+    <h2>Merry Christmas</h2>
+    <p>Wishing you a wonderful festive season and a smooth journey into the new year.<br><span class="christmas-greeting__signature">Your Swiss Rent a Car team</span></p>
+  </div>
+  <span class="christmas-greeting__star" aria-hidden="true">✦</span>
+</aside>
 
 <!-- ✈️ AIRPORT PICKUP -->
 <section class="airport-pickup-teaser airport-pickup-teaser--after-hero" aria-labelledby="airport-pickup-title" data-aos="fade-up">
@@ -359,6 +373,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
       <div class="vehicle-bg" style="background-image:url('img/indeximg/minivanhero.webp');"></div>
       <div class="vehicle-overlay"></div>
       <div class="vehicle-content">
+        <span class="christmas-gift-tag"><span aria-hidden="true">✧</span> Room for the whole family</span>
         <h3>7–9 Seater & Minivan</h3>
         <p>Comfortable for families or small groups – modern, safe, and equipped for long journeys.</p>
         <a href="iframeminivan_en.html" class="btn-red">Rent a Minivan</a>
@@ -406,6 +421,8 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 <!-- 💎 BENEFITS SECTION -->
 <section class="benefits" id="benefits" data-aos="fade-up">
+  <div class="christmas-pine-accent christmas-pine-accent--left" aria-hidden="true"></div>
+  <div class="christmas-constellation" aria-hidden="true">✧<span>✦</span>✧</div>
   <div class="benefits-container">
     <h2 data-aos="fade-down" data-aos-delay="100">Your Benefits with Swiss Rent a Car</h2>
 
@@ -450,6 +467,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 <!-- ✨ SERVICES SECTION -->
 <section class="services" id="services" data-aos="fade-up">
+  <div class="christmas-service-label"><span aria-hidden="true">❄</span> A little comfort. All season long.</div>
   <div class="services-header" data-aos="fade-down">
     <h2>Our Services</h2>
     <p>Experience modern mobility – rental, transfer, and airport service in one place.</p>
@@ -507,6 +525,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 <!-- 🚘 ELEGANT VEHICLE SLIDESHOW -->
 <section class="srac-elegantvehicles" id="mostrented" data-aos="fade-up">
+  <div class="christmas-ribbon-label"><span aria-hidden="true">✦</span> Your festive getaway</div>
   <div class="srac-elegant-header" data-aos="fade-down">
     <h2>Our Most Popular Vehicles</h2>
     <p>Choose from our most rented vehicles – comfort, functionality, and style in every category.</p>
@@ -638,6 +657,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- ⭐ REVIEWS SECTION -->
 <section class="reviews" id="reviews" data-aos="fade-up">
+  <div class="christmas-review-note">The best gift? Your trust.</div>
   <div class="reviews-header" data-aos="fade-down">
     <h2>Satisfied Customers, Real Reviews</h2>
     <p>Find out why customers recommend Swiss Rent a Car in Kloten.</p>
@@ -827,6 +847,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- 📍 OUR LOCATIONS SECTION -->
 <section class="srac-locations" id="locations" data-aos="fade-up">
+  <div class="christmas-location-label"><span aria-hidden="true">⌂</span> Your journey home starts here</div>
   <div class="srac-locations-header" data-aos="fade-down">
     <h2>Our Locations</h2>
     <div class="srac-locations-underline"></div>
@@ -923,6 +944,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- 🤝 PARTNERS SECTION -->
 <section class="partners-section" id="partners" data-aos="fade-up">
+  <div class="christmas-pine-accent christmas-pine-accent--right" aria-hidden="true"></div>
   <div class="partners-header" data-aos="fade-down">
     <h2>Our Partners</h2>
     <p>Strong collaborations ensuring quality, reliability and first-class service across Switzerland.</p>
@@ -950,6 +972,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- 🔻 FOOTER -->
 <footer class="footer" id="contact">
+  <div class="christmas-village" aria-hidden="true"></div>
+  <div class="christmas-footer-greeting"><span aria-hidden="true">✦</span> Happy holidays &amp; safe travels <span aria-hidden="true">✦</span></div>
   <div class="footer-container">
     <div class="footer-col">
       <h3>About Us</h3>

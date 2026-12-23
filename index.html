@@ -85,9 +85,10 @@
   <meta name="msapplication-TileImage" content="favicon-4/mstile-150x150.png">  <link rel="stylesheet" href="anniversary-popup.css">
   <script src="anniversary-popup.js" defer></script>
   <link rel="stylesheet" href="blog/teaser.css">
+  <link rel="stylesheet" href="christmas.css">
 </head>
 
-<body>
+<body class="christmas-page">
 <!-- ===== TOP BAR ===== -->
 <div class="topbar" id="topbar">
   <div class="topbar-container">
@@ -287,10 +288,11 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 </script>
 
-.hero-section .hero-bg img {
-
 <!-- 🚗 HERO SECTION -->
-<section class="hero-section" id="home" data-aos="fade-in">
+<section class="hero-section christmas-hero" id="home" data-aos="fade-in">
+  <div class="christmas-lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="christmas-snow" aria-hidden="true"></div>
+  <div class="christmas-ornaments" aria-hidden="true"></div>
   <picture class="hero-bg">
     <!-- Mobile -->
     <source srcset="img/indeximg/background.webp" media="(max-width: 768px)">
@@ -303,6 +305,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
   <div class="hero-overlay">
     <div class="hero-content" data-aos="fade-up" data-aos-delay="300">
+      <span class="christmas-eyebrow">GEMEINSAM DURCH DIE FESTTAGE</span>
       <h1>Swiss Rent a Car <br> Autos, Lieferwagen, Minivans & Minibusse mieten in Zürich</h1>
       <p>
         Bei <strong>Swiss Rent a Car</strong> in <strong>Kloten bei Zürich</strong> finden Sie moderne 
@@ -314,6 +317,15 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
     </div>
   </div>
 </section>
+
+<aside class="christmas-greeting" aria-label="Frohe Weihnachten">
+  <span class="christmas-greeting__star" aria-hidden="true">✦</span>
+  <div>
+    <h2>Frohe Weihnachten</h2>
+    <p>Wir wünschen Ihnen besinnliche Festtage und eine gute Fahrt ins neue Jahr.<br><span class="christmas-greeting__signature">Ihr Swiss Rent a Car Team</span></p>
+  </div>
+  <span class="christmas-greeting__star" aria-hidden="true">✦</span>
+</aside>
 
 <!-- 🚗 VEHICLE RENT OPTIONS SECTION -->
 <section class="vehicle-cards" data-aos="fade-up">
@@ -351,6 +363,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
       <div class="vehicle-bg" style="background-image:url('img/indeximg/minivanhero.webp');"></div>
       <div class="vehicle-overlay"></div>
       <div class="vehicle-content">
+        <span class="christmas-gift-tag"><span aria-hidden="true">✧</span> Platz für die ganze Familie</span>
         <h3>7–9-Plätzer & Mini Van</h3>
         <p>Bequem für Familien oder Gruppen – komfortabel, modern und sicher unterwegs.</p>
         <a href="iframeminivan.html" class="btn-red">Jetzt Mini Van mieten</a>
@@ -419,6 +432,8 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 <!-- 💎 VORTEILE SECTION (überarbeitet & edel) -->
 <section class="benefits" id="vorteile" data-aos="fade-up">
+  <div class="christmas-pine-accent christmas-pine-accent--left" aria-hidden="true"></div>
+  <div class="christmas-constellation" aria-hidden="true">✧<span>✦</span>✧</div>
   <div class="benefits-container">
     <h2 data-aos="fade-down" data-aos-delay="100">Ihre Vorteile mit Swiss Rent a Car</h2>
 
@@ -460,6 +475,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 <!-- ✨ SERVICE SECTION (luxury style) -->
 <section class="services" id="services" data-aos="fade-up">
+  <div class="christmas-service-label"><span aria-hidden="true">❄</span> Entspannt unterwegs. Auch an den Festtagen.</div>
   <div class="services-header" data-aos="fade-down">
     <h2>Unsere Services</h2>
     <p>Erleben Sie Mobilität neu – ob Miete, Transfer oder Airport-Service.</p>
@@ -524,6 +540,7 @@ document.querySelectorAll(".dropdown > a").forEach(link => {
 
 <!-- 🚘 ELEGANT VEHICLE SLIDESHOW -->
 <section class="srac-elegantvehicles" id="mostrented" data-aos="fade-up">
+  <div class="christmas-ribbon-label"><span aria-hidden="true">✦</span> Für Ihre Festtagsreise</div>
   <div class="srac-elegant-header" data-aos="fade-down">
     <h2>Unsere beliebtesten Fahrzeuge</h2>
     <p>Wählen Sie aus unseren meistgemieteten Fahrzeugen – Komfort, Funktionalität und Stil in jeder Klasse.</p>
@@ -660,6 +677,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- ⭐ KUNDENBEWERTUNGEN SECTION -->
 <section class="reviews" id="reviews" data-aos="fade-up">
+  <div class="christmas-review-note">Das schönste Geschenk? Ihr Vertrauen.</div>
   <div class="reviews-header" data-aos="fade-down">
     <h2>Zufriedene Kunden, echte Bewertungen</h2>
     <p>Erfahren Sie, warum Kundinnen und Kunden Swiss Rent a Car in Kloten weiterempfehlen.</p>
@@ -856,6 +874,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- 📍 OUR LOCATIONS SECTION -->
 <section class="srac-locations" id="locations" data-aos="fade-up">
+  <div class="christmas-location-label"><span aria-hidden="true">⌂</span> Hier beginnt Ihre Fahrt nach Hause</div>
   <div class="srac-locations-header" data-aos="fade-down">
     <h2>Unsere Standorte</h2>
     <div class="srac-locations-underline"></div>
@@ -960,6 +979,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- 🤝 PARTNERS SECTION -->
 <section class="partners-section" id="partners" data-aos="fade-up">
+  <div class="christmas-pine-accent christmas-pine-accent--right" aria-hidden="true"></div>
   <div class="partners-header" data-aos="fade-down">
     <h2>Unsere Partner</h2>
     <p>Starke Kooperationen für Qualität, Zuverlässigkeit und Service auf höchstem Niveau in der ganzen Schweiz.
@@ -985,6 +1005,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- 🔻 FOOTER SECTION -->
 <footer class="footer" id="contact" >
+  <div class="christmas-village" aria-hidden="true"></div>
+  <div class="christmas-footer-greeting"><span aria-hidden="true">✦</span> Frohe Festtage &amp; gute Fahrt <span aria-hidden="true">✦</span></div>
   <div class="footer-container">
     <!-- Über uns -->
     <div class="footer-col">

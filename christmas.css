@@ -1,0 +1,312 @@
+/* Seasonal decoration shared by the German and English homepages. */
+.christmas-hero.hero-section {
+  min-height: 76vh;
+  padding: 175px 5% 65px;
+  background: #142820;
+}
+
+.christmas-hero .hero-overlay {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  padding: 25px 0;
+  background: transparent;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.christmas-hero .hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.christmas-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(110deg, rgb(9 31 25 / 88%), rgb(13 20 23 / 70%), rgb(35 15 15 / 75%));
+  pointer-events: none;
+}
+
+.christmas-hero .hero-content {
+  transform: none;
+  flex: 0 1 800px;
+  width: 100%;
+  margin-inline: auto;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.christmas-hero .hero-content h1 {
+  color: #fff5de;
+}
+
+.christmas-lights {
+  position: absolute;
+  top: 130px;
+  left: -2%;
+  width: 104%;
+  height: 28px;
+  z-index: 3;
+  display: flex;
+  justify-content: space-around;
+  border-top: 2px solid #69806b;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.christmas-lights span {
+  position: relative;
+  width: 9px;
+  height: 15px;
+  margin-top: 8px;
+  border-radius: 45% 45% 50% 50%;
+  background: #ffe2a0;
+  box-shadow: 0 0 12px 3px rgb(255 210 125 / 55%);
+}
+
+.christmas-lights span::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 3px;
+  width: 3px;
+  height: 9px;
+  background: #69806b;
+}
+
+.christmas-lights span:nth-child(3n) {
+  background: #ff8d81;
+  box-shadow: 0 0 12px 3px rgb(226 75 62 / 40%);
+}
+
+.christmas-snow {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: .55;
+  background-image: radial-gradient(circle, #fff 1px, transparent 2px),
+    radial-gradient(circle, #fff 1.5px, transparent 2.5px);
+  background-size: 137px 151px, 233px 211px;
+  background-position: 12px 24px, 67px 81px;
+  mask-image: linear-gradient(#000, transparent 90%);
+}
+
+.christmas-greeting {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 4vw, 60px);
+  padding: 30px 24px;
+  border-block: 1px solid #d7bd83;
+  background: radial-gradient(ellipse at top, #24493b, #112d24);
+  text-align: center;
+}
+
+.christmas-greeting h2 {
+  margin: 0 0 8px;
+  color: #f9e5b8;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 400;
+}
+
+.christmas-greeting p {
+  margin: 0;
+  color: #fff8ea;
+  font-size: .95rem;
+}
+
+.christmas-greeting__signature {
+  display: inline-block;
+  margin-top: 6px;
+  color: #dfc99d;
+  font-size: .85rem;
+}
+
+.christmas-greeting__star {
+  flex-shrink: 0;
+  color: #e9c77f;
+  font-size: 2rem;
+}
+
+/* Opening: glass ornaments at the edges, a quiet centre for the copy. */
+.christmas-ornaments {
+  position: absolute;
+  inset: 105px 0 auto auto;
+  width: clamp(120px, 20vw, 300px);
+  height: 470px;
+  z-index: 3;
+  background: url('img/christmas-ornaments.svg') top right / contain no-repeat;
+  pointer-events: none;
+}
+
+.christmas-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #e4c689;
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .24em;
+}
+
+.christmas-hero .hero-content { max-width: 850px; }
+.christmas-hero .hero-content h1 { text-wrap: balance; }
+.christmas-hero .hero-content p { max-width: 690px; margin-inline: auto; }
+.christmas-hero .btn-hero { border: 1px solid #e3ba76; }
+
+/* Fleet: cream paper and one gift tag on the family vehicle. */
+.christmas-page .vehicle-cards {
+  background: #faf7f0;
+  border-bottom: 1px solid #e8dfce;
+}
+
+.christmas-gift-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 5px 13px;
+  margin-bottom: 12px;
+  border: 1px solid #d8bb7d;
+  border-radius: 2px 12px 12px 2px;
+  background: #fff2d6;
+  color: #573e22;
+  font-size: .72rem;
+  font-weight: 600;
+  text-shadow: none;
+}
+
+/* Benefits: a small constellation, with generous breathing room. */
+.christmas-page .benefits { background: #fff; }
+.christmas-constellation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 22px;
+  color: #bb9556;
+  font-size: 1.2rem;
+}
+.christmas-constellation span { font-size: 2rem; }
+.christmas-page .benefit-card { border-bottom: 2px solid #d9c398; }
+
+/* Services: winter blue and a snowflake, instead of another garland. */
+.christmas-page .services {
+  background: linear-gradient(160deg, #edf3f4, #f8faf9 65%);
+}
+.christmas-service-label,
+.christmas-location-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-inline: 20px;
+  margin-bottom: 20px;
+  color: #45616a;
+  font-size: .8rem;
+  text-align: center;
+}
+.christmas-service-label span { font-size: 1.7rem; color: #7595a2; }
+.christmas-page .service { border-bottom: 3px solid #9fb8bf; }
+
+/* A single ribbon divides the image banner from the featured fleet. */
+.christmas-page .srac-elegantvehicles { background: #fcfaf5; }
+.christmas-ribbon-label {
+  position: relative;
+  display: table;
+  width: fit-content;
+  margin: 0 auto 28px;
+  padding: 9px 26px;
+  background: #8e2634;
+  color: #fff1d7;
+  box-shadow: 0 5px 0 #651d28;
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-align: center;
+}
+.christmas-ribbon-label span { margin-right: 8px; color: #ebca89; }
+
+/* Reviews: a handwritten thank-you, on a warm paper background. */
+.christmas-page .reviews {
+  background: radial-gradient(ellipse at top left, #f6e9db, transparent 65%), #fbf7f2;
+}
+.christmas-review-note {
+  margin: 0 auto 22px;
+  padding-inline: 20px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.25rem, 3vw, 1.9rem);
+  font-style: italic;
+  color: #8e3d41;
+  text-align: center;
+}
+.christmas-page .review-card { border: 1px solid #e4d7c9; }
+
+/* Locations: a small homecoming note; partners stay visually quiet. */
+.christmas-location-label { color: #6a775f; letter-spacing: .04em; }
+.christmas-location-label span { font-size: 1.7rem; }
+.christmas-page .partners-section { background: #fff; }
+
+/* Two occasional pine accents, leaving the other seasonal motifs distinct. */
+.christmas-page :is(.benefits, .partners-section) { position: relative; }
+.christmas-pine-accent {
+  position: absolute;
+  top: 0;
+  width: clamp(110px, 17vw, 200px);
+  height: 80px;
+  background: url('img/christmas-branch.svg') top left / contain no-repeat;
+  pointer-events: none;
+}
+.christmas-pine-accent--left { left: 0; }
+.christmas-pine-accent--right { right: 0; transform: scaleX(-1); }
+
+/* The closing scene is a Swiss winter village, not a repeated header. */
+.christmas-page .footer {
+  position: relative;
+  border-top: 0;
+  background: #112d25;
+}
+.christmas-village {
+  height: clamp(110px, 16vw, 220px);
+  width: 100%;
+  margin: -1px 0 35px;
+  background: url('img/christmas-village.svg') bottom center / cover no-repeat;
+  pointer-events: none;
+}
+.christmas-page .footer { padding-top: 0; }
+.christmas-footer-greeting {
+  box-sizing: border-box;
+  padding: 0 20px 36px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  color: #f9e5b8;
+  text-align: center;
+}
+.christmas-footer-greeting span { margin-inline: 12px; color: #d9b776; }
+
+@media (max-width: 1100px) {
+  .christmas-ornaments { width: 145px; opacity: .65; }
+}
+
+@media (max-width: 750px) {
+  .christmas-hero.hero-section { min-height: 65vh; padding: 140px 5% 40px; }
+  .christmas-hero .hero-content { padding: 12px 4px; }
+  .christmas-hero .hero-content h1 { font-size: clamp(1.5rem, 6vw, 2rem); }
+  .christmas-ornaments { top: 72px; width: 88px; height: 138px; opacity: .8; }
+  .christmas-lights { top: 90px; }
+  .christmas-lights span:nth-child(even) { visibility: hidden; }
+  .christmas-eyebrow { max-width: 240px; margin: 0 auto 16px; font-size: .6rem; line-height: 1.8; }
+  .christmas-greeting { gap: 12px; padding: 28px 16px; }
+  .christmas-greeting__star { font-size: 1.1rem; }
+  .christmas-greeting p { font-size: .85rem; }
+  .christmas-village { background-size: auto 140px; height: 140px; }
+  .christmas-footer-greeting span { margin-inline: 5px; font-size: 1rem; }
+}
+
